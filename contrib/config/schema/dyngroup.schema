@@ -87,5 +87,3 @@ objectClass ( DynGroupOC:1
 	NAME 'dgIdentityAux'
 	SUP top AUXILIARY
 	MAY ( dgIdentity $ dgAuthz ) )
-
-

@@ -13,4 +13,3 @@ olcRootDN: OPENLDAP_ROOT_DN,OPENLDAP_SUFFIX
 -
 replace: olcSuffix
 olcSuffix: OPENLDAP_SUFFIX
-
