@@ -18,4 +18,3 @@ ou: People
 dn: ou=Group,OPENLDAP_SUFFIX
 objectClass: organizationalUnit
 ou: Group
-

@@ -25,7 +25,7 @@ olcAttributeTypes: {7}( 2.5.4.10 NAME ( 'o' 'organizationName' ) DESC 'RFC2256
  : organization this object belongs to' SUP name )
 olcAttributeTypes: {8}( 2.5.4.11 NAME ( 'ou' 'organizationalUnitName' ) DESC '
  RFC2256: organizational unit this object belongs to' SUP name )
-olcAttributeTypes: {9}( 2.5.4.12 NAME 'title' DESC 'RFC2256: title associated 
+olcAttributeTypes: {9}( 2.5.4.12 NAME 'title' DESC 'RFC2256: title associated
  with the entity' SUP name )
 olcAttributeTypes: {10}( 2.5.4.14 NAME 'searchGuide' DESC 'RFC2256: search gui
  de, deprecated by enhancedSearchGuide' SYNTAX 1.3.6.1.4.1.1466.115.121.1.25 )
@@ -79,9 +79,9 @@ olcAttributeTypes: {27}( 2.5.4.31 NAME 'member' DESC 'RFC2256: member of a gro
  up' SUP distinguishedName )
 olcAttributeTypes: {28}( 2.5.4.32 NAME 'owner' DESC 'RFC2256: owner (of the ob
  ject)' SUP distinguishedName )
-olcAttributeTypes: {29}( 2.5.4.33 NAME 'roleOccupant' DESC 'RFC2256: occupant 
+olcAttributeTypes: {29}( 2.5.4.33 NAME 'roleOccupant' DESC 'RFC2256: occupant
  of role' SUP distinguishedName )
-olcAttributeTypes: {30}( 2.5.4.36 NAME 'userCertificate' DESC 'RFC2256: X.509 
+olcAttributeTypes: {30}( 2.5.4.36 NAME 'userCertificate' DESC 'RFC2256: X.509
  user certificate, use ;binary' EQUALITY certificateExactMatch SYNTAX 1.3.6.1.
  4.1.1466.115.121.1.8 )
 olcAttributeTypes: {31}( 2.5.4.37 NAME 'cACertificate' DESC 'RFC2256: X.509 CA
@@ -116,8 +116,8 @@ olcAttributeTypes: {41}( 2.5.4.48 NAME 'protocolInformation' DESC 'RFC2256: pr
 olcAttributeTypes: {42}( 2.5.4.50 NAME 'uniqueMember' DESC 'RFC2256: unique me
  mber of a group' EQUALITY uniqueMemberMatch SYNTAX 1.3.6.1.4.1.1466.115.121.1
  .34 )
-olcAttributeTypes: {43}( 2.5.4.51 NAME 'houseIdentifier' DESC 'RFC2256: house 
- identifier' EQUALITY caseIgnoreMatch SUBSTR caseIgnoreSubstringsMatch SYNTAX 
+olcAttributeTypes: {43}( 2.5.4.51 NAME 'houseIdentifier' DESC 'RFC2256: house
+ identifier' EQUALITY caseIgnoreMatch SUBSTR caseIgnoreSubstringsMatch SYNTAX
  1.3.6.1.4.1.1466.115.121.1.15{32768} )
 olcAttributeTypes: {44}( 2.5.4.52 NAME 'supportedAlgorithms' DESC 'RFC2256: su
  pported algorithms' SYNTAX 1.3.6.1.4.1.1466.115.121.1.49 )
@@ -143,8 +143,8 @@ olcAttributeTypes: {51}( 1.2.840.113549.1.9.1 NAME ( 'email' 'emailAddress' 'p
  1.1466.115.121.1.26{128} )
 olcObjectClasses: {0}( 2.5.6.2 NAME 'country' DESC 'RFC2256: a country' SUP to
  p STRUCTURAL MUST c MAY ( searchGuide $ description ) )
-olcObjectClasses: {1}( 2.5.6.3 NAME 'locality' DESC 'RFC2256: a locality' SUP 
- top STRUCTURAL MAY ( street $ seeAlso $ searchGuide $ st $ l $ description ) 
+olcObjectClasses: {1}( 2.5.6.3 NAME 'locality' DESC 'RFC2256: a locality' SUP
+ top STRUCTURAL MAY ( street $ seeAlso $ searchGuide $ st $ l $ description )
  )
 olcObjectClasses: {2}( 2.5.6.4 NAME 'organization' DESC 'RFC2256: an organizat
  ion' SUP top STRUCTURAL MUST o MAY ( userPassword $ searchGuide $ seeAlso $ b
@@ -160,8 +160,8 @@ olcObjectClasses: {3}( 2.5.6.5 NAME 'organizationalUnit' DESC 'RFC2256: an org
   $ telephoneNumber $ internationaliSDNNumber $ facsimileTelephoneNumber $ str
  eet $ postOfficeBox $ postalCode $ postalAddress $ physicalDeliveryOfficeName
   $ st $ l $ description ) )
-olcObjectClasses: {4}( 2.5.6.6 NAME 'person' DESC 'RFC2256: a person' SUP top 
- STRUCTURAL MUST ( sn $ cn ) MAY ( userPassword $ telephoneNumber $ seeAlso $ 
+olcObjectClasses: {4}( 2.5.6.6 NAME 'person' DESC 'RFC2256: a person' SUP top
+ STRUCTURAL MUST ( sn $ cn ) MAY ( userPassword $ telephoneNumber $ seeAlso $
  description ) )
 olcObjectClasses: {5}( 2.5.6.7 NAME 'organizationalPerson' DESC 'RFC2256: an o
  rganizational person' SUP person STRUCTURAL MAY ( title $ x121Address $ regis
@@ -177,29 +177,29 @@ olcObjectClasses: {6}( 2.5.6.8 NAME 'organizationalRole' DESC 'RFC2256: an org
  ostOfficeBox $ postalCode $ postalAddress $ physicalDeliveryOfficeName $ ou $
   st $ l $ description ) )
 olcObjectClasses: {7}( 2.5.6.9 NAME 'groupOfNames' DESC 'RFC2256: a group of n
- ames (DNs)' SUP top STRUCTURAL MUST ( member $ cn ) MAY ( businessCategory $ 
+ ames (DNs)' SUP top STRUCTURAL MUST ( member $ cn ) MAY ( businessCategory $
  seeAlso $ owner $ ou $ o $ description ) )
 olcObjectClasses: {8}( 2.5.6.10 NAME 'residentialPerson' DESC 'RFC2256: an res
  idential person' SUP person STRUCTURAL MUST l MAY ( businessCategory $ x121Ad
- dress $ registeredAddress $ destinationIndicator $ preferredDeliveryMethod $ 
+ dress $ registeredAddress $ destinationIndicator $ preferredDeliveryMethod $
  telexNumber $ teletexTerminalIdentifier $ telephoneNumber $ internationaliSDN
  Number $ facsimileTelephoneNumber $ preferredDeliveryMethod $ street $ postOf
- ficeBox $ postalCode $ postalAddress $ physicalDeliveryOfficeName $ st $ l ) 
+ ficeBox $ postalCode $ postalAddress $ physicalDeliveryOfficeName $ st $ l )
  )
 olcObjectClasses: {9}( 2.5.6.11 NAME 'applicationProcess' DESC 'RFC2256: an ap
  plication process' SUP top STRUCTURAL MUST cn MAY ( seeAlso $ ou $ l $ descri
  ption ) )
 olcObjectClasses: {10}( 2.5.6.12 NAME 'applicationEntity' DESC 'RFC2256: an ap
- plication entity' SUP top STRUCTURAL MUST ( presentationAddress $ cn ) MAY ( 
+ plication entity' SUP top STRUCTURAL MUST ( presentationAddress $ cn ) MAY (
  supportedApplicationContext $ seeAlso $ ou $ o $ l $ description ) )
-olcObjectClasses: {11}( 2.5.6.13 NAME 'dSA' DESC 'RFC2256: a directory system 
+olcObjectClasses: {11}( 2.5.6.13 NAME 'dSA' DESC 'RFC2256: a directory system
  agent (a server)' SUP applicationEntity STRUCTURAL MAY knowledgeInformation )
 olcObjectClasses: {12}( 2.5.6.14 NAME 'device' DESC 'RFC2256: a device' SUP to
  p STRUCTURAL MUST cn MAY ( serialNumber $ seeAlso $ owner $ ou $ o $ l $ desc
  ription ) )
 olcObjectClasses: {13}( 2.5.6.15 NAME 'strongAuthenticationUser' DESC 'RFC2256
  : a strong authentication user' SUP top AUXILIARY MUST userCertificate )
-olcObjectClasses: {14}( 2.5.6.16 NAME 'certificationAuthority' DESC 'RFC2256: 
+olcObjectClasses: {14}( 2.5.6.16 NAME 'certificationAuthority' DESC 'RFC2256:
  a certificate authority' SUP top AUXILIARY MUST ( authorityRevocationList $ c
  ertificateRevocationList $ cACertificate ) MAY crossCertificatePair )
 olcObjectClasses: {15}( 2.5.6.17 NAME 'groupOfUniqueNames' DESC 'RFC2256: a gr
@@ -213,7 +213,7 @@ olcObjectClasses: {17}( 2.5.6.16.2 NAME 'certificationAuthority-V2' SUP certif
 olcObjectClasses: {18}( 2.5.6.19 NAME 'cRLDistributionPoint' SUP top STRUCTURA
  L MUST ( cn ) MAY ( certificateRevocationList $ authorityRevocationList $ del
  taRevocationList ) )
-olcObjectClasses: {19}( 2.5.6.20 NAME 'dmd' SUP top STRUCTURAL MUST ( dmdName 
+olcObjectClasses: {19}( 2.5.6.20 NAME 'dmd' SUP top STRUCTURAL MUST ( dmdName
  ) MAY ( userPassword $ searchGuide $ seeAlso $ businessCategory $ x121Address
   $ registeredAddress $ destinationIndicator $ preferredDeliveryMethod $ telex
  Number $ teletexTerminalIdentifier $ telephoneNumber $ internationaliSDNNumbe
@@ -224,7 +224,7 @@ olcObjectClasses: {20}( 2.5.6.21 NAME 'pkiUser' DESC 'RFC2587: a PKI user' SUP
 olcObjectClasses: {21}( 2.5.6.22 NAME 'pkiCA' DESC 'RFC2587: PKI certificate a
  uthority' SUP top AUXILIARY MAY ( authorityRevocationList $ certificateRevoca
  tionList $ cACertificate $ crossCertificatePair ) )
-olcObjectClasses: {22}( 2.5.6.23 NAME 'deltaCRL' DESC 'RFC2587: PKI user' SUP 
+olcObjectClasses: {22}( 2.5.6.23 NAME 'deltaCRL' DESC 'RFC2587: PKI user' SUP
  top AUXILIARY MAY deltaRevocationList )
 olcObjectClasses: {23}( 1.3.6.1.4.1.250.3.15 NAME 'labeledURIObject' DESC 'RFC
  2079: object that contains the URI attribute type' MAY ( labeledURI ) SUP top
